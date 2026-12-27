@@ -1,0 +1,33 @@
+{
+ "n": 5668,
+ "name": "Road & Pedestrian Safety Guide",
+ "function": "Interactive road & pedestrian safety guide with educational guidance, myths and truths and FAQs",
+ "palette": "#2a9d8f",
+ "layout": "shield",
+ "port": 56680,
+ "defaults": [
+  18.0,
+  4.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  13.5,
+  1.5,
+  13.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (road safety routines)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 106 L54 16 M84 106 L66 16 M60 92 v-10 M60 68 v-10 M60 44 v-10\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"30\" r=\"7\" fill=\"none\" stroke=\"#2a9d8f\" stroke-width=\"5\"/></svg>"
+}
